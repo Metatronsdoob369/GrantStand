@@ -1,0 +1,124 @@
+[
+  {
+    "name": "SBIR.gov API",
+    "url": "https://www.sbir.gov/api/solicitations.json",
+    "status": 404,
+    "final_url": "https://www.sbir.gov/api/solicitations.json",
+    "content_type": "text/html; charset=UTF-8",
+    "is_json": false,
+    "body_preview": "\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-2JN1MJTXM1\"></script>\n<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag",
+    "error": null
+  },
+  {
+    "name": "SBIR.gov API v2",
+    "url": "https://api.sbir.gov/solicitations",
+    "status": null,
+    "error": "HTTPSConnectionPool(host='api.sbir.gov', port=443): Max retries exceeded with url: /solicitations (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x10fe4cb90>: Failed to "
+  },
+  {
+    "name": "SBIR.gov API v3",
+    "url": "https://www.sbir.gov/solicitations/api",
+    "status": 404,
+    "final_url": "https://www.sbir.gov/solicitations/api",
+    "content_type": "text/html; charset=UTF-8",
+    "is_json": false,
+    "body_preview": "\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-2JN1MJTXM1\"></script>\n<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag",
+    "error": null
+  },
+  {
+    "name": "SBIR.gov search",
+    "url": "https://www.sbir.gov/solicitations?status=open&format=json",
+    "status": 404,
+    "final_url": "https://www.sbir.gov/solicitations?status=open&format=json",
+    "content_type": "text/html; charset=UTF-8",
+    "is_json": false,
+    "body_preview": "\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-2JN1MJTXM1\"></script>\n<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag",
+    "error": null
+  },
+  {
+    "name": "NSF SBIR page",
+    "url": "https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5371",
+    "status": 404,
+    "final_url": "https://www.nsf.gov/programid/5371",
+    "content_type": "text/html; charset=UTF-8",
+    "is_json": false,
+    "body_preview": "\n\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<link rel=\"canonical\" href=\"https://www.nsf.gov/page-not-found\" />\n<link rel=\"icon\" href=\"/themes/custom/nsf_theme/favicons/favicon-32x32.png\" />\n<link rel=\"icon\" sizes=\"16x16\" href=\"",
+    "error": null
+  },
+  {
+    "name": "NSF SBIR API",
+    "url": "https://www.nsf.gov/services/funding/programs/5371",
+    "status": 404,
+    "final_url": "https://www.nsf.gov/services/funding/programs/5371",
+    "content_type": "text/html; charset=UTF-8",
+    "is_json": false,
+    "body_preview": "\n\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<link rel=\"canonical\" href=\"https://www.nsf.gov/page-not-found\" />\n<link rel=\"icon\" href=\"/themes/custom/nsf_theme/favicons/favicon-32x32.png\" />\n<link rel=\"icon\" sizes=\"16x16\" href=\"",
+    "error": null
+  },
+  {
+    "name": "DOD SBIR API",
+    "url": "https://www.defensesbirsttr.mil/api/solicitations",
+    "status": 403,
+    "final_url": "https://www.defensesbirsttr.mil/api/solicitations",
+    "content_type": "text/html",
+    "is_json": false,
+    "body_preview": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;defensesbirsttr&#46;mil&#47;api&#47;solicitations\" on this server.<P>\nReference&#32;&#35;18&#46;a697c017&#46;1781842593&#46;61c422a\n<P>https&#58;&#47;&#47;",
+    "error": null
+  },
+  {
+    "name": "DOD SBIR page",
+    "url": "https://www.defensesbirsttr.mil/SBIR-STTR/Opportunities/",
+    "status": 403,
+    "final_url": "https://www.defensesbirsttr.mil/SBIR-STTR/Opportunities/",
+    "content_type": "text/html",
+    "is_json": false,
+    "body_preview": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;defensesbirsttr&#46;mil&#47;SBIR&#45;STTR&#47;Opportunities&#47;\" on this server.<P>\nReference&#32;&#35;18&#46;a697c017&#46;1781842593&#46;61c4368\n<P>https",
+    "error": null
+  },
+  {
+    "name": "DOE SBIR API",
+    "url": "https://science.osti.gov/api/sbir",
+    "status": 404,
+    "final_url": "https://science.osti.gov/api/sbir",
+    "content_type": "text/html; charset=utf-8",
+    "is_json": false,
+    "body_preview": "\ufeff\r\n<!DOCTYPE html>\r\n<html lang=\"en-US\" class=\"noJs\" xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n    \r\n<meta name=\"VIcurrentDateTime\" content=\"639174393949258547\">\r\n<meta name=\"VirtualFolder\" content=\"/\">\r\n<script type=\"text/javascript\" src=\"/layouts/system/VisitorIdentification.js\"></script>\r\n\r\n ",
+    "error": null
+  },
+  {
+    "name": "DOE SBIR page",
+    "url": "https://science.osti.gov/sbir/Funding-Opportunities",
+    "status": 200,
+    "final_url": "https://science.osti.gov/sbir/Funding-Opportunities",
+    "content_type": "text/html; charset=utf-8",
+    "is_json": false,
+    "body_preview": "\ufeff\r\n<!DOCTYPE html>\r\n<html lang=\"en-US\" class=\"noJs\" xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n    \r\n<meta name=\"VIcurrentDateTime\" content=\"639174393961599344\">\r\n<meta name=\"VirtualFolder\" content=\"/\">\r\n<script type=\"text/javascript\" src=\"/layouts/system/VisitorIdentification.js\"></script>\r\n\r\n ",
+    "error": null
+  },
+  {
+    "name": "HHS SBIR page",
+    "url": "https://www.sbir.gov/sbirsearch/award/all",
+    "status": 404,
+    "final_url": "https://www.sbir.gov/sbirsearch/award/all",
+    "content_type": "text/html; charset=UTF-8",
+    "is_json": false,
+    "body_preview": "\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-2JN1MJTXM1\"></script>\n<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag",
+    "error": null
+  },
+  {
+    "name": "USDA SBIR page",
+    "url": "https://www.usda.gov/grants",
+    "status": null,
+    "error": "HTTPSConnectionPool(host='www.usda.gov', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "name": "NASA SBIR page",
+    "url": "https://www.sbir.gov/sbirsearch/award/all?agency=NASA",
+    "status": 404,
+    "final_url": "https://www.sbir.gov/sbirsearch/award/all?agency=NASA",
+    "content_type": "text/html; charset=UTF-8",
+    "is_json": false,
+    "body_preview": "\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-2JN1MJTXM1\"></script>\n<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag",
+    "error": null
+  }
+]
